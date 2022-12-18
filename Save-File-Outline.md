@@ -2,48 +2,49 @@ The save file consists of 12 sections, each containing a collection of related d
 
 # THUM
 
-Save thumbnail in load screen
+* Save thumbnail in load screen
 
 # FLAG
 
-Game and field flags, quest data, visited locations, permissions (WIP)
+* Game and field flags, quest data, visited locations, permissions (WIP)
 
 # GAME
 
-Field and player data (WIP)
+* Field and player data (WIP)
 
 # TIME
 
-In-game time data
+* In-game time data
 
 # PCPM
 
-Most likely stands for "Player Character Position Metadata"; contains coordinates (x,y,z) and angle (degrees) of the three players currently being used
+* Most likely stands for "Player Character Position Metadata"
+* Contains coordinates (x,y,z) and angle (degrees) of the three players currently being used
 
 # CAMD
 
-Camera data
+* Camera data
 
 # ITEM
 
-Inventory data
+* Inventory data
 
 # WTHR
 
-Weather data
+* Weather data
 
 # SNDS
 
-I have no clue (WIP)
+* I have no clue (WIP)
 
 # MINE
 
-Ether mine cooldowns
+* Ether mine cooldowns
 
 # TBOX
 
-Field treasure box data
+* Field treasure box data
 
 # OPTD
 
-System options
+* System options
