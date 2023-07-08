@@ -10,7 +10,7 @@ The save file consists of 12 sections, each containing a collection of related d
 | CAMD         | 11F30             | 11F40            | 11F2E              | Camera Metadata                                                         |
 | ITEM         | 11F60             | 24080            | 11F5E              | Inventory                                                               |
 | WTHR         | 24090             | 240A0            | 2408E              | Weather                                                                 |
-| SNDS         | 240C0             | 240D0            | 240BE              | I have no clue what this is (WIP)                                       |
+| SNDS         | 240C0             | 240D0            | 240BE              | Sound Data? (snd->sound) Not sure what is stored here                                    |
 | MINE         | 240F0             | 24474            | 240EE              | Ether mine cooldowns                                                    |
-| TBOX         | 244A0             | 246D4            | 2449E              | Field treasure box data                                                 |
+| TBOX         | 244A0             | 246D4            | 2449E              | Treasure box data                                                 |
 | OPTD         | 248B0             | 248F0            | 248AE              | System options                                                          |
